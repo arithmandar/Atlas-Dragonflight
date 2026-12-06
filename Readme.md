@@ -78,5 +78,5 @@ module, choose one of the following:
 
 ## License
 
-Atlas Shadowlands is released under the GNU General Public License (GPL).
+Atlas Dragonflight is released under the GNU General Public License (GPL).
 See the license text included with the addon for the full terms.
