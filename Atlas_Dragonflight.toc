@@ -1,0 +1,48 @@
+﻿## Interface: 120107
+## Title: Atlas Dragonflight
+## Notes: Dragonflight instance maps for Atlas
+## Title-deDE: Atlas Dragonflight
+## Notes-deDE: Instanzkarten für Dragonflight in Atlas
+## Title-esES: Atlas Dragonflight
+## Notes-esES: Mapas de instancias de Dragonflight para Atlas
+## Title-esMX: Atlas Dragonflight
+## Notes-esMX: Mapas de instancias de Dragonflight para Atlas
+## Title-frFR: Atlas Dragonflight
+## Notes-frFR: Cartes des instances de Dragonflight pour Atlas
+## Title-itIT: Atlas Dragonflight
+## Notes-itIT: Mappe delle istanze di Dragonflight per Atlas
+## Title-koKR: Atlas 용군단
+## Notes-koKR: Atlas용 용군단 던전 지도
+## Title-ptBR: Atlas Dragonflight
+## Notes-ptBR: Mapas das masmorras de Dragonflight para o Atlas
+## Title-ruRU: Atlas Dragonflight
+## Notes-ruRU: Карты подземелий Dragonflight для Atlas
+## Title-zhCN: Atlas 巨龙时代
+## Notes-zhCN: 为 Atlas 提供《巨龙时代》的副本地图
+## Title-zhTW: Atlas 巨龍崛起
+## Notes-zhTW: 為 Atlas 提供《巨龍崛起》的副本地圖
+## Author: arith, nanderson11
+## Version: @project-version@
+## IconTexture: Interface\WorldMap\WorldMap-Icon
+## RequiredDeps: Atlas
+## Category: Map
+## Category-deDE: Karte
+## Category-esES: Mapa
+## Category-esMX: Mapa
+## Category-frFR: Carte
+## Category-itIT: Mappa
+## Category-koKR: 지도
+## Category-ptBR: Mapa
+## Category-ruRU: Карта
+## Category-zhCN: 地图
+## Category-zhTW: 地圖
+## X-Category: Map & Minimap
+## X-Date: @project-date-iso@
+## X-License: GPLv2
+## X-Website: 
+## X-Curse-Project-ID: 
+## X-WoWI-ID: 
+
+Locale\Locales.xml
+Core\Core.lua
+Core\Data.lua
