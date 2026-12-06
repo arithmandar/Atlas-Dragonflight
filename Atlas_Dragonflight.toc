@@ -39,9 +39,8 @@
 ## X-Category: Map & Minimap
 ## X-Date: @project-date-iso@
 ## X-License: GPLv2
-## X-Website: 
-## X-Curse-Project-ID: 
-## X-WoWI-ID: 
+## X-Website: https://www.curseforge.com/wow/addons/atlas-dragonflight
+## X-Curse-Project-ID: 1856250
 
 Locale\Locales.xml
 Core\Core.lua
